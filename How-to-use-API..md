@@ -1,3 +1,20 @@
+# Add to workspace
+Add CurseMaven to your dependency repositories
+```Gradle
+repositories {
+    maven {
+        url = "https://www.cursemaven.com"
+    }
+}
+```
+Then add Server-Translations to your dependencies
+```Gradle
+dependencies {
+    modCompile "curse.maven:server-translations:3040435"
+}
+```
+
+
 # Implementing new translation keys
 It's being done the same way as client side, it's in `assets/<modid>/lang/<language code>.json`
 
