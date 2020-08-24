@@ -12,7 +12,7 @@ repositories {
 Then add Server-Translations to your dependencies
 ```Gradle
 dependencies {
-    modCompile "curse.maven:server-translations:3040435"
+    modCompile "curse.maven:server-translations:3040820"
 }
 ```
 
