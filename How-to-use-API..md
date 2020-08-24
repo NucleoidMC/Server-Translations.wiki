@@ -39,3 +39,9 @@ ServerTranslations.sendTranslatedMessage(
    playerEntity // PlayerEntity
 );
 ```
+## Getting the translated message for a player
+```Java
+ServerTranslations.getMessageForPlayer(
+   new TranslatableText("translation.key", args), // TranslatableText
+   playerEntity // PlayerEntity
+); // Returns a LiteralText```
