@@ -12,37 +12,13 @@ repositories {
 Then add Server-Translations to your dependencies
 ```Gradle
 dependencies {
-    modCompile "curse.maven:server-translations:3043737"
+    modCompile "curse.maven:server-translations:3044356"
 }
 ```
 
 
 # Implementing new translation keys
-It's being done the same way as client side, it's in `assets/<modid>/lang/<language code>.json`
+Translation files path should looks this `data/<modid>/lang/<language code>.json`
 
-# Sending message to client in their own language
-## Sending to all players
-```Java
-ServerTranslations.sendTranslatedMessageToAll(
-   new TranslatableText("translation.key", args), // TranslatableText
-   MessageType.CHAT, // MessageType
-   Utils.nilUUID(), // UUID
-   minecraftServer // MinecraftServer
-);
-```
-## Sending to one player
-```Java
-ServerTranslations.sendTranslatedMessage(
-   new TranslatableText("translation.key", args), // TranslatableText
-   MessageType.CHAT, // MessageType
-   Utils.nilUUID(), // UUID
-   playerEntity // PlayerEntity
-);
-```
-## Getting the translated message for a player
-```Java
-ServerTranslations.getMessageForPlayer(
-   new TranslatableText("translation.key", args), // TranslatableText
-   playerEntity // PlayerEntity
-); // Returns a LiteralText
-```
+# Using new translation keys
+Simply create a new TranslatableText using the key.
