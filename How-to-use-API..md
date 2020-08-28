@@ -1,5 +1,3 @@
-Note: this mod doesn't work in dev because of the way it gathers translations from mod files in mods folder.
-
 # Add to your workspace
 Add CurseMaven to your dependency repositories
 ```Gradle
