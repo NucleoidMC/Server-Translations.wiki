@@ -20,3 +20,6 @@ Translation files path should looks this `data/<modid>/lang/<language code>.json
 
 # Using new translation keys
 Simply create a new TranslatableText using the key.
+
+# Useful methods
+WIP
