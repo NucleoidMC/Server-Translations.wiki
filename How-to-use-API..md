@@ -1,4 +1,4 @@
-# Add to your workspace
+# Add to your workspace (Outdated!)
 Add CurseMaven to your dependency repositories
 ```Gradle
 repositories {
